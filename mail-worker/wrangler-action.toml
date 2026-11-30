@@ -7,7 +7,7 @@ enabled = true
 
 [[routes]]
 pattern = "${CUSTOM_DOMAIN}"
-custom_domain = true
+custom_domain = false
 
 [[d1_databases]]
 binding = "db"
